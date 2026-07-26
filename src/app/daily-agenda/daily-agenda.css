@@ -1,0 +1,71 @@
+.daily-agenda {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.agenda-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.refresh-button {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.refresh-button:hover {
+  background: #1d4ed8;
+}
+
+.day-view {
+  display: grid;
+  grid-template-columns: 70px minmax(0, 1fr);
+  gap: 0.5rem;
+  align-items: start;
+}
+
+.hours-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.time-row {
+  height: 60px;
+  font-size: 0.85rem;
+  color: #777;
+  font-weight: 600;
+  display: flex;
+  align-items: flex-start;
+}
+
+.timeline-column {
+  position: relative;
+  min-height: 960px;
+  border-left: 1px solid #e0e0e0;
+  padding-left: 0.5rem;
+}
+
+.timeline-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.hour-line {
+  height: 60px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.activity-card {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  display: block;
+}

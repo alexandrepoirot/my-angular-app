@@ -1,0 +1,29 @@
+<div class="daily-agenda">
+  <div class="agenda-header">
+    <h3>Agenda du jour</h3>
+    <button type="button" class="refresh-button" (click)="refreshActivities()">Refresh</button>
+  </div>
+
+  <div class="day-view">
+    <div class="hours-column">
+      <div class="time-row" *ngFor="let hour of hours">{{ hour }}</div>
+    </div>
+
+    <div class="timeline-column">
+      <div class="timeline-grid">
+        <div class="hour-line" *ngFor="let hour of hours"></div>
+      </div>
+
+      <app-element-agenda
+        *ngFor="let activity of activities"
+        class="activity-card"
+        [style.top.px]="getTop(activity)"
+        [style.height.px]="getHeight(activity)"
+        [start]="activity.start"
+        [end]="activity.end"
+        [title]="activity.title"
+        [color]="activity.color"
+      ></app-element-agenda>
+    </div>
+  </div>
+</div>
